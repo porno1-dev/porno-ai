@@ -7,6 +7,11 @@
   <meta name="description" content="PORNO.IA — catálogo privado de descoberta e organização de conteúdo adulto legal.">
   <title>PORNO.IA — Catálogo privado</title>
   <link rel="stylesheet" href="./styles.css">
+  <style>
+    .catalog-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0 22px}.catalog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}.catalog-card{overflow:hidden;border:1px solid #30303d;border-radius:15px;background:#171720;min-width:0}.catalog-card img,.catalog-card video{display:block;width:100%;height:230px;object-fit:cover;background:#101018}.catalog-card-body{padding:12px}.catalog-card h3{font-size:15px;margin:0 0 6px;overflow-wrap:anywhere}.catalog-card p{font-size:12px;color:#aaa;margin:0}.catalog-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}.catalog-tags span{font-size:11px;color:#ccc;background:#292936;border-radius:20px;padding:4px 7px}.catalog-message{padding:30px 18px;text-align:center;border:1px dashed #3b3b49;border-radius:15px;color:#aaa}.catalog-load{display:block;margin:22px auto 0;background:#ff5b00;color:white;border:0;border-radius:10px;padding:12px 20px;font-weight:700;cursor:pointer}.catalog-source{display:inline-block;margin-top:8px;color:#ff9a62;font-size:12px;text-decoration:none}
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="./supabase-config.js"></script>
   <script defer src="./app.js"></script>
 </head>
 <body>
@@ -65,14 +70,11 @@
     <section class="library" id="colecoes">
       <div class="section-head">
         <div><p class="eyebrow">BIBLIOTECA</p><h2>Seu acervo</h2></div>
-        <span class="pill">EM PREPARAÇÃO</span>
+        <span class="pill" id="catalogCount">Carregando acervo…</span>
       </div>
-      <div class="empty-state">
-        <div class="empty-icon">✳</div>
-        <h3>Seu catálogo começa aqui</h3>
-        <p>Quando o Supabase estiver conectado, esta área poderá carregar itens, coleções e descobertas salvas na sua conta.</p>
-        <a href="./adm/" class="text-link">Abrir painel administrativo ↗</a>
-      </div>
+      <div class="catalog-toolbar"><span class="muted" id="catalogStatus">Buscando conteúdos aprovados…</span><span class="muted" id="catalogPageInfo"></span></div>
+      <div id="catalogGrid" class="catalog-grid" aria-live="polite"><div class="catalog-message">Carregando biblioteca…</div></div>
+      <button id="loadMoreCatalog" class="catalog-load" hidden>Carregar mais</button>
     </section>
   </main>
   <footer><a class="brand small" href="./">PORNO<span>.</span>IA</a><span>Catálogo privado · Acesso 18+</span><span>Somente conteúdo legal e consensual.</span></footer>
