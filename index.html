@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b12">
+  <meta name="description" content="PORNO.IA — catálogo privado de descoberta e organização de conteúdo adulto legal.">
+  <title>PORNO.IA — Catálogo privado</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-card">
+      <div class="brand-mark">P<span>.</span>IA</div>
+      <p class="eyebrow">ACESSO RESTRITO · 18+</p>
+      <h1 id="ageTitle">Conteúdo destinado<br>somente a adultos.</h1>
+      <p>Ao continuar, você declara ter 18 anos ou mais e concorda em acessar apenas conteúdo legal, consensual e publicado com autorização.</p>
+      <button class="primary" id="confirmAge">Tenho 18 anos ou mais</button>
+      <button class="quiet" id="leaveSite">Sair</button>
+      <small>Esta confirmação visual não substitui verificação de idade legal.</small>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="PORNO.IA início">PORNO<span>.</span>IA</a>
+    <nav aria-label="Navegação principal">
+      <a class="active" href="#descobrir">Descobrir</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#colecoes">Coleções</a>
+    </nav>
+    <a class="admin-link" href="./adm/">Área administrativa <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="descobrir">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> SEU CATÁLOGO PRIVADO</p>
+        <h1>Descobertas em um só <em>lugar.</em></h1>
+        <p class="hero-text">Organize referências e links de fontes autorizadas, encontre novidades e monte suas próprias coleções.</p>
+        <div class="searchbar">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Buscar por título, tag ou categoria..." autocomplete="off">
+          <kbd>ENTER</kbd>
+        </div>
+        <div class="hero-meta"><span>Privado por padrão</span><i></i><span>Curadoria organizada</span><i></i><span>18+</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="art-panel"><span class="art-symbol">✳</span><span>DISCOVERY<br>ENGINE</span><b>01 / 04</b></div>
+      </div>
+    </section>
+
+    <section class="section-head" id="categorias">
+      <div><p class="eyebrow">EXPLORE O ACERVO</p><h2>Suas categorias</h2></div>
+      <span class="muted" id="resultCount">0 categorias</span>
+    </section>
+    <section class="category-grid" id="categoryGrid" aria-live="polite">
+      <button class="category-card" data-category="Vídeos"><span class="cat-icon">▶</span><span><b>Vídeos</b><small>Links e referências</small></span><span class="arrow">↗</span></button>
+      <button class="category-card" data-category="Imagens"><span class="cat-icon">▧</span><span><b>Imagens</b><small>Galerias autorizadas</small></span><span class="arrow">↗</span></button>
+      <button class="category-card" data-category="GIFs"><span class="cat-icon">GIF</span><span><b>GIFs</b><small>Animações curtas</small></span><span class="arrow">↗</span></button>
+      <button class="category-card" data-category="Animações"><span class="cat-icon">✧</span><span><b>Animações</b><small>Conteúdo animado</small></span><span class="arrow">↗</span></button>
+    </section>
+
+    <section class="library" id="colecoes">
+      <div class="section-head">
+        <div><p class="eyebrow">BIBLIOTECA</p><h2>Seu acervo</h2></div>
+        <span class="pill">EM PREPARAÇÃO</span>
+      </div>
+      <div class="empty-state">
+        <div class="empty-icon">✳</div>
+        <h3>Seu catálogo começa aqui</h3>
+        <p>Quando o Supabase estiver conectado, esta área poderá carregar itens, coleções e descobertas salvas na sua conta.</p>
+        <a href="./adm/" class="text-link">Abrir painel administrativo ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand small" href="./">PORNO<span>.</span>IA</a><span>Catálogo privado · Acesso 18+</span><span>Somente conteúdo legal e consensual.</span></footer>
+</body>
+</html>
