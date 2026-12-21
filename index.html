@@ -8,6 +8,7 @@
   <title>PORNO.IA — Catálogo privado</title>
   <link rel="stylesheet" href="./styles.css">
   <style>
+    .external-sources{padding:22px 0 34px}.source-intro{color:#9997aa;font-size:13px;line-height:1.7;margin:-5px 0 18px}.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.source-panel{min-width:0;border:1px solid #30303d;border-radius:15px;background:#171720;padding:14px}.source-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.source-heading h3{font:600 18px "Space Grotesk";margin:0}.source-heading p,.source-panel small{color:#9997aa;font-size:11px;line-height:1.6}.source-heading p{margin:4px 0 0}.source-open{white-space:nowrap;color:#ff9a62;border:1px solid #594033;border-radius:8px;padding:9px 11px;font-size:11px}.source-panel iframe{width:100%;height:480px;border:1px solid #30303d;border-radius:9px;background:#0b0b12}.source-panel small{display:block;margin-top:10px}@media(max-width:760px){.source-grid{grid-template-columns:1fr}.source-panel iframe{height:420px}.source-heading{align-items:flex-start;flex-wrap:wrap}}
     .catalog-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0 22px}.catalog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}.catalog-card{overflow:hidden;border:1px solid #30303d;border-radius:15px;background:#171720;min-width:0}.catalog-card img,.catalog-card video{display:block;width:100%;height:230px;object-fit:cover;background:#101018}.catalog-card-body{padding:12px}.catalog-card h3{font-size:15px;margin:0 0 6px;overflow-wrap:anywhere}.catalog-card p{font-size:12px;color:#aaa;margin:0}.catalog-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}.catalog-tags span{font-size:11px;color:#ccc;background:#292936;border-radius:20px;padding:4px 7px}.catalog-message{padding:30px 18px;text-align:center;border:1px dashed #3b3b49;border-radius:15px;color:#aaa}.catalog-load{display:block;margin:22px auto 0;background:#ff5b00;color:white;border:0;border-radius:10px;padding:12px 20px;font-weight:700;cursor:pointer}.catalog-source{display:inline-block;margin-top:8px;color:#ff9a62;font-size:12px;text-decoration:none}
   </style>
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -33,6 +34,7 @@
       <a class="active" href="#descobrir">Descobrir</a>
       <a href="#categorias">Categorias</a>
       <a href="#colecoes">Coleções</a>
+      <a href="#fontes">Fontes externas</a>
     </nav>
     <a class="admin-link" href="./adm/">Área administrativa <span>↗</span></a>
   </header>
@@ -65,6 +67,27 @@
       <button class="category-card" data-category="Imagens"><span class="cat-icon">▧</span><span><b>Imagens</b><small>Galerias autorizadas</small></span><span class="arrow">↗</span></button>
       <button class="category-card" data-category="GIFs"><span class="cat-icon">GIF</span><span><b>GIFs</b><small>Animações curtas</small></span><span class="arrow">↗</span></button>
       <button class="category-card" data-category="Animações"><span class="cat-icon">✧</span><span><b>Animações</b><small>Conteúdo animado</small></span><span class="arrow">↗</span></button>
+    </section>
+
+
+    <section class="external-sources" id="fontes">
+      <div class="section-head">
+        <div><p class="eyebrow">NAVEGAÇÃO EXTERNA</p><h2>Fontes integradas</h2></div>
+        <span class="muted">Sites de terceiros · 18+</span>
+      </div>
+      <p class="source-intro">Tente navegar pelas fontes aqui mesmo. Se uma delas bloquear a incorporação, use o botão para abrir o site original em outra aba.</p>
+      <div class="source-grid">
+        <article class="source-panel">
+          <div class="source-heading"><div><h3>Rule34</h3><p>Galeria e publicações originais</p></div><a class="source-open" href="https://rule34.xxx/" target="_blank" rel="noopener noreferrer">Abrir Rule34 ↗</a></div>
+          <iframe title="Rule34 — site externo" src="https://rule34.xxx/" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <small>Se aparecer uma tela vazia ou bloqueio, o Rule34 não permite ser exibido dentro de outros sites. Abra pelo botão acima.</small>
+        </article>
+        <article class="source-panel">
+          <div class="source-heading"><div><h3>Pornhub</h3><p>Site e vídeos da plataforma</p></div><a class="source-open" href="https://www.pornhub.com/" target="_blank" rel="noopener noreferrer">Abrir Pornhub ↗</a></div>
+          <iframe title="Pornhub — site externo" src="https://www.pornhub.com/" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <small>O site inteiro pode bloquear incorporação. Vídeos individuais podem oferecer um código oficial de incorporação na opção Compartilhar → Embed.</small>
+        </article>
+      </div>
     </section>
 
     <section class="library" id="colecoes">
